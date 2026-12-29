@@ -1954,8 +1954,8 @@ const PROJECTS = [
     "cat": "sec",
     "featured": true,
     "title": {
-      "fr": "Authentification Wi-Fi centralisée — pfSense, OpenLDAP & FreeRADIUS",
-      "en": "Centralised Wi-Fi authentication — pfSense, OpenLDAP & FreeRADIUS"
+      "fr": "Projet de Licence — Authentification Wi-Fi centralisée — pfSense, OpenLDAP & FreeRADIUS",
+      "en": "Bachelor's Degree Project (Licence) — Centralised Wi-Fi authentication — pfSense, OpenLDAP & FreeRADIUS"
     },
     "tagline": {
       "fr": "Un portail captif qui valide les comptes dans l’annuaire avant d’ouvrir Internet.",
