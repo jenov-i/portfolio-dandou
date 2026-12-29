@@ -1535,47 +1535,48 @@ const PROJECTS = [
   {
     "id": "bacula",
     "fiche": "https://github.com/jenov-i/sysadmin-lab/tree/main/21-projets-personnels/06-sauvegarde-restauration-bacula-nas",
-    "year": "2025",
+    "year": "2026",
     "cat": "sys",
     "featured": true,
     "title": {
-      "fr": "Sauvegarde et restauration — Bacula + NAS",
-      "en": "Backup and restore — Bacula + NAS"
+      "fr": "Sauvegarde et restauration centralisées — Bacula + NAS OpenMediaVault",
+      "en": "Centralised backup and restore — Bacula + OpenMediaVault NAS"
     },
     "tagline": {
-      "fr": "Une politique de sauvegarde testée, pas seulement configurée.",
-      "en": "A backup policy that is tested, not just configured."
+      "fr": "Une politique Full/Incrémentale testée jusqu’à la restauration sélective.",
+      "en": "A Full/Incremental backup policy tested all the way to selective restore."
     },
     "context": {
-      "fr": "Projet de soutenance de licence : concevoir une chaîne de sauvegarde fiable vers un NAS, puis prouver que la restauration fonctionne.",
-      "en": "Bachelor’s thesis project: design a reliable backup chain to a NAS, then prove that restore actually works."
+      "fr": "Mémoire de Licence professionnelle (ESGAE, LP-ASR 2025-2026) : trois VM VMware sur réseau NAT — bacula-srv, nas-srv (OpenMediaVault) et client-srv — pour sauvegarder les données d’un serveur vers un NAS en NFS, puis restaurer réellement un fichier.",
+      "en": "Bachelor’s thesis (ESGAE, LP-ASR 2025-2026): three VMware VMs on a NAT network — bacula-srv, nas-srv (OpenMediaVault) and client-srv — to back up a server’s data to an NFS NAS, then actually restore a file."
     },
     "bullets": {
       "fr": [
-        "Architecture Bacula Director / Storage Daemon / File Daemon sur machines virtuelles.",
-        "Définition des jobs, pools, volumes et calendriers de rétention.",
-        "Stockage des sauvegardes sur NAS et contrôle de l’espace.",
-        "Tests de restauration complète et sélective, documentés.",
-        "Rédaction du rapport technique de soutenance."
+        "Bacula 9.6 Community : Director (9101), Storage Daemon (9103), File Daemon (9102) et console bconsole.",
+        "NAS OpenMediaVault exporté en NFS vers 192.168.20.10, monté sur /mnt/nas-backups et persistant dans fstab.",
+        "Catalogue MariaDB 10.11 : pools Full (30 jours) et Incremental (14 jours), cycle WeeklyCycle.",
+        "Sauvegarde Full puis restauration sélective d’un fichier prouvée par « Backup OK » et « Restore OK ».",
+        "Mémoire de 73 pages anonymisé, 32 captures assainies, 9 configurations et 4 scripts publiés."
       ],
       "en": [
-        "Bacula Director / Storage Daemon / File Daemon architecture on virtual machines.",
-        "Defined jobs, pools, volumes and retention schedules.",
-        "Stored backups on a NAS and monitored capacity.",
-        "Documented full and selective restore tests.",
-        "Wrote the technical thesis report."
+        "Bacula 9.6 Community: Director (9101), Storage Daemon (9103), File Daemon (9102) and bconsole.",
+        "OpenMediaVault NAS exported over NFS to 192.168.20.10, mounted on /mnt/nas-backups and persisted in fstab.",
+        "MariaDB 10.11 catalogue: Full (30-day) and Incremental (14-day) pools, WeeklyCycle schedule.",
+        "Full backup then selective restore of a file proven by “Backup OK” and “Restore OK”.",
+        "73-page anonymised thesis, 32 sanitised screenshots, 9 configurations and 4 scripts published."
       ]
     },
     "result": {
-      "fr": "Restaurations complètes et sélectives validées ; rapport et procédures remis.",
-      "en": "Full and selective restores validated; report and procedures delivered."
+      "fr": "Chaîne complète opérationnelle : sauvegarde Full/Incrémentale vers le NAS, restauration sélective validée et catalogue MariaDB sauvegardé.",
+      "en": "Full chain operational: Full/Incremental backup to the NAS, selective restore validated and MariaDB catalogue backed up."
     },
     "stack": [
-      "Bacula",
-      "NAS",
-      "Linux",
-      "VMware",
-      "Bash"
+      "Bacula 9.6",
+      "OpenMediaVault",
+      "NFS",
+      "MariaDB 10.11",
+      "Ubuntu 22.04",
+      "VMware"
     ]
   },
   {
@@ -1962,8 +1963,8 @@ const PROJECTS = [
       "en": "A captive portal that validates directory accounts before granting Internet access."
     },
     "context": {
-      "fr": "Mémoire de licence professionnelle (LP-ASR 2024-2025) : pfSense 2.7.2 en pare-feu, DHCP et portail captif pour les employés, FreeRADIUS 3.0 et OpenLDAP pour valider les comptes, avec deux SSID simulés sur bornes D-Link DWL-2600AP.",
-      "en": "Bachelor’s thesis (LP-ASR 2024-2025): pfSense 2.7.2 as firewall, DHCP and captive portal for staff, FreeRADIUS 3.0 and OpenLDAP to validate accounts, with two SSIDs simulated on D-Link DWL-2600AP access points."
+      "fr": "Mémoire de Licence professionnelle (LP-ASR 2024-2025) : pfSense 2.7.2 en pare-feu, DHCP et portail captif pour les employés, FreeRADIUS 3.0 et OpenLDAP pour valider les comptes, avec deux SSID simulés sur bornes D-Link DWL-2600AP. Le mémoire de 60 pages est publié en version anonymisée.",
+      "en": "Bachelor’s thesis (LP-ASR 2024-2025): pfSense 2.7.2 as firewall, DHCP and captive portal for staff, FreeRADIUS 3.0 and OpenLDAP to validate accounts, with two SSIDs simulated on D-Link DWL-2600AP access points. The 60-page thesis is published in an anonymised version."
     },
     "bullets": {
       "fr": [
@@ -1971,14 +1972,14 @@ const PROJECTS = [
         "OpenLDAP (slapd) : base dc=test,dc=local, groupes admins et employes, comptes de démonstration.",
         "FreeRADIUS 3.0 connecté à l’annuaire par le module LDAP, client pfSense déclaré.",
         "SSID WIFI_EMPLOYES en portail captif et WIFI_INVITES en WPA2-PSK.",
-        "21 captures assainies, 12 configurations et 12 scripts publiés, secrets masqués."
+        "Mémoire de 60 pages anonymisé, 21 captures assainies, 12 configurations, 12 scripts et 3 extraits publiés, secrets masqués."
       ],
       "en": [
         "pfSense 2.7.2 with three interfaces: WAN, LAN_EMPLOYES and LAN_INVITES.",
         "OpenLDAP (slapd): dc=test,dc=local base, admins and employes groups, demo accounts.",
         "FreeRADIUS 3.0 linked to the directory through the LDAP module, pfSense RADIUS client declared.",
         "WIFI_EMPLOYES SSID on a captive portal, WIFI_INVITES in WPA2-PSK.",
-        "21 sanitised screenshots, 12 configurations and 12 scripts published, secrets masked."
+        "60-page anonymised thesis, 21 sanitised screenshots, 12 configurations, 12 scripts and 3 excerpts published, secrets masked."
       ]
     },
     "result": {
