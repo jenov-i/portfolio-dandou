@@ -1285,6 +1285,47 @@ const LABS = [
     ]
   },
   {
+    "cat": "defensive",
+    "slug": "11-cybersecurite-defensive/538-construire-un-soc-complet-de-laboratoire-siem-soar-gestion-de-cas",
+    "date": "2026-12-31",
+    "level": "advanced",
+    "title": {
+      "fr": "Construire un SOC complet de laboratoire (SIEM, SOAR, gestion de cas)",
+      "en": "Build a complete lab SOC (SIEM, SOAR, case management)"
+    },
+    "tagline": {
+      "fr": "Wazuh 4.14.12, n8n 2.50.23 et DFIR-IRIS v3.0.0 chaînés sur un incident réel.",
+      "en": "Wazuh 4.14.12, n8n 2.50.23 and DFIR-IRIS v3.0.0 chained on a real incident."
+    },
+    "context": {
+      "fr": "Détecter un dépôt de fichier ou une force brute SSH, router l'alerte et ouvrir un cas sans intervention manuelle.",
+      "en": "Detect a file drop or SSH brute force, route the alert and open a case without manual action."
+    },
+    "bullets": {
+      "fr": [
+        "SIEM Wazuh all-in-one avec agent 001, FIM temps réel et règles locales.",
+        "SOAR n8n : webhook, normalisation, création d'alerte IRIS et escalade conditionnelle.",
+        "Réponse active firewall-drop 300 s et gestion de cas DFIR-IRIS auto-hébergée."
+      ],
+      "en": [
+        "Wazuh all-in-one SIEM with agent 001, real-time FIM and local rules.",
+        "n8n SOAR: webhook, normalisation, IRIS alert creation and conditional escalation.",
+        "300 s firewall-drop active response and self-hosted DFIR-IRIS case management."
+      ]
+    },
+    "result": {
+      "fr": "Incident prouvé : alerte 100210 escaladée en cas IRIS #3, force brute 5712 bloquée 300 s.",
+      "en": "Proven incident: 100210 alert escalated to IRIS case #3, 5712 brute force blocked for 300 s."
+    },
+    "stack": [
+      "Wazuh",
+      "n8n",
+      "DFIR-IRIS",
+      "Docker",
+      "SOC"
+    ]
+  },
+  {
     "cat": "intrusion",
     "slug": "12-tests-intrusion/554-attaque-csrf-sur-application-de-test-et-correction",
     "date": "2026-11-22",
