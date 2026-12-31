@@ -1406,6 +1406,47 @@ const LABS = [
     ]
   },
   {
+    "cat": "intrusion",
+    "slug": "12-tests-intrusion/562-elevation-de-privileges-vm-linux-vulnerable",
+    "date": "2026-12-31",
+    "level": "intermediate",
+    "title": {
+      "fr": "Élévation de privilèges sur une VM Linux volontairement vulnérable",
+      "en": "Privilege escalation on an intentionally vulnerable Linux VM"
+    },
+    "tagline": {
+      "fr": "Quatre chemins de stagiaire à root, prouvés puis corrigés.",
+      "en": "Four paths from stagiaire to root, proven then fixed."
+    },
+    "context": {
+      "fr": "Démontrer comment un compte sans privilège devient root sur une VM mal configurée, puis vérifier la remédiation.",
+      "en": "Show how an unprivileged account becomes root on a misconfigured VM, then verify the remediation."
+    },
+    "bullets": {
+      "fr": [
+        "SUID find, sudo NOPASSWD awk, capacité cap_dac_read_search sur tar.",
+        "Script de sauvegarde root modifiable par stagiaire exécuté via cron.",
+        "Correction des quatre voies et rejeu en échec depuis le compte non privilégié."
+      ],
+      "en": [
+        "SUID find, sudo NOPASSWD awk, cap_dac_read_search capability on tar.",
+        "Root backup script writable by stagiaire and run through cron.",
+        "All four paths fixed and replayed as failures from the unprivileged account."
+      ]
+    },
+    "result": {
+      "fr": "Quatre élévations à root prouvées par journaux et captures, puis correctifs validés.",
+      "en": "Four privilege escalations to root proven by logs and screenshots, then fixes validated."
+    },
+    "stack": [
+      "Linux",
+      "SUID",
+      "Sudo",
+      "Capabilities",
+      "Cron"
+    ]
+  },
+  {
     "cat": "conteneurs",
     "slug": "14-conteneurs-kubernetes/01-installer-docker-et-executer-ses-premiers-conteneurs",
     "date": "2026-12-21",
