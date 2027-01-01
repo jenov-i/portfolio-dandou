@@ -1451,6 +1451,51 @@ const LABS = [
     ]
   },
   {
+    "cat": "defensive",
+    "slug": "11-cybersecurite-defensive/512-ecrire-des-regles-de-detection-sigma-et-les-convertir-pour-u",
+    "date": "2027-01-01",
+    "level": "intermediate",
+    "title": {
+      "fr": "Écrire des règles de détection Sigma et les convertir pour un SIEM",
+      "en": "Write Sigma detection rules and convert them for a SIEM"
+    },
+    "tagline": {
+      "fr": "10 règles Sigma testées sur logs réels : 18 correspondances scénario, 0 contrôle, conversions Splunk SPL et Elasticsearch Lucene.",
+      "en": "10 Sigma rules tested on real logs: 18 scenario matches, 0 control, Splunk SPL and Elasticsearch Lucene conversions."
+    },
+    "context": {
+      "fr": "Écrire dix règles de détection Sigma et prouver leur fonctionnement sur de vrais journaux Linux avant de les convertir pour deux SIEM.",
+      "en": "Write ten Sigma detection rules and prove they work on real Linux logs before converting them for two SIEMs."
+    },
+    "bullets": {
+      "fr": [
+        "10 règles YAML (4 syslog/auth, 2 process_creation, 4 file_event) avec UUID, tags ATT&CK et niveaux medium/high.",
+        "Journaux réels d'auth.log, syslog et auditd (scénario sshd/useradd/usermod/sudo/sudoers/cron/authorized_keys, /dev/tcp + contrôle bénin), normalisés en 6 JSONL.",
+        "sigma match : 18 correspondances sur 10/10 règles en scénario, 0 correspondance sur le contrôle ; conversions 10 requêtes Splunk SPL et 10 Lucene.",
+        "Nettoyage complet (compte, fichiers, authorized_keys), visudo OK, auditd actif et preuves figées avec SHA-256."
+      ],
+      "en": [
+        "10 YAML rules (4 syslog/auth, 2 process_creation, 4 file_event) with UUID, ATT&CK tags and medium/high levels.",
+        "Real auth.log, syslog and auditd logs (sshd/useradd/usermod/sudo/sudoers/cron/authorized_keys, /dev/tcp scenario + benign control), normalised into 6 JSONL files.",
+        "sigma match: 18 matches on 10/10 rules in the scenario, 0 match on the control; conversions to 10 Splunk SPL and 10 Lucene queries.",
+        "Full cleanup (account, files, authorized_keys), visudo OK, auditd active and frozen evidence with SHA-256."
+      ]
+    },
+    "result": {
+      "fr": "10/10 règles déclenchées sur les journaux réels (18 correspondances), 0 faux positif sur le contrôle, 10 requêtes SPL et 10 Lucene générées.",
+      "en": "10/10 rules triggered on real logs (18 matches), 0 false positive on the control, 10 SPL and 10 Lucene queries generated."
+    },
+    "stack": [
+      "Sigma",
+      "sigma-cli",
+      "Splunk SPL",
+      "Elasticsearch",
+      "auditd",
+      "Linux",
+      "Ubuntu 22.04"
+    ]
+  },
+  {
     "cat": "intrusion",
     "slug": "12-tests-intrusion/554-attaque-csrf-sur-application-de-test-et-correction",
     "date": "2026-11-22",
