@@ -1367,6 +1367,48 @@ const LABS = [
     ]
   },
   {
+    "cat": "defensive",
+    "slug": "11-cybersecurite-defensive/503-analyser-des-logs-dauthentification-ssh-pour-reperer-la-forc",
+    "date": "2027-01-01",
+    "level": "beginner",
+    "title": {
+      "fr": "Analyser des logs d’authentification SSH pour repérer la force brute",
+      "en": "Analyse SSH authentication logs to detect brute-force attacks"
+    },
+    "tagline": {
+      "fr": "90 tentatives SSH en 30 s, 89 échecs, succès victime : détection sur auth.log et blocage vérifié.",
+      "en": "90 SSH attempts in 30 s, 89 failures, victim login: auth.log detection and verified blocking."
+    },
+    "context": {
+      "fr": "Détecter une attaque par force brute SSH à partir d'un journal d'authentification réel et confirmer la compromission d'un compte.",
+      "en": "Detect SSH brute-force from a real authentication log and confirm whether an account was compromised."
+    },
+    "bullets": {
+      "fr": [
+        "Rafale réelle lab-linux-01 → lab-linux-04 : 10 comptes × 9 mots de passe, 90 tentatives en 30 s, 89 échecs et 1 succès victime.",
+        "Détecteur auth.log : comptage par IP et compte, pic fenêtre glissante 60 s (89 échecs), succès après échecs, verdict COMPROMISSION PROBABLE.",
+        "Réponse iptables vérifiée par 3 sondes TCP en timeout (0 ligne de l'attaquant), contrôle témoin, journal figé SHA-256 et nettoyage complet."
+      ],
+      "en": [
+        "Real lab-linux-01 → lab-linux-04 burst: 10 accounts × 9 passwords, 90 attempts in 30 s, 89 failures and 1 victim login.",
+        "auth.log detector: per-IP and per-account counts, 60 s sliding-window peak (89 failures), success after failures, COMPROMISSION PROBABLE verdict.",
+        "Verified iptables response with 3 timed-out TCP probes (0 attacker log lines), witness control, SHA-256 frozen log and full cleanup."
+      ]
+    },
+    "result": {
+      "fr": "89 échecs en 26 s (pic 89/60 s), 2 succès victime après échecs, blocage iptables vérifié et faux positif témoin documenté.",
+      "en": "89 failures in 26 s (peak 89/60 s), 2 victim logins after failures, verified iptables block and documented witness false positive."
+    },
+    "stack": [
+      "Linux",
+      "OpenSSH",
+      "auth.log",
+      "iptables",
+      "Détection",
+      "Ubuntu 22.04"
+    ]
+  },
+  {
     "cat": "intrusion",
     "slug": "12-tests-intrusion/554-attaque-csrf-sur-application-de-test-et-correction",
     "date": "2026-11-22",
