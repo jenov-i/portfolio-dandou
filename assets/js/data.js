@@ -1409,6 +1409,48 @@ const LABS = [
     ]
   },
   {
+    "cat": "defensive",
+    "slug": "11-cybersecurite-defensive/516-configurer-lintegrite-des-fichiers-avec-aide-ou-wazuh-fim",
+    "date": "2027-01-01",
+    "level": "intermediate",
+    "title": {
+      "fr": "Configurer l’intégrité des fichiers avec AIDE ou Wazuh FIM",
+      "en": "Configure file integrity monitoring with AIDE or Wazuh FIM"
+    },
+    "tagline": {
+      "fr": "166 entrées surveillées, 5 altérations détectées en code 5, alerte timer à 60 s et nettoyage vérifié.",
+      "en": "166 monitored entries, 5 tampering actions detected as exit code 5, 60 s timer alert and verified cleanup."
+    },
+    "context": {
+      "fr": "Mettre en place une surveillance d'intégrité de fichiers réelle sur une VM Ubuntu et prouver la détection d'une chaîne d'altérations.",
+      "en": "Deploy real file integrity monitoring on an Ubuntu VM and prove detection of a tampering chain."
+    },
+    "bullets": {
+      "fr": [
+        "AIDE 0.17.4 : configuration dédiée, 10 chemins surveillés (sudoers, comptes, sshd, cron, systemd, /srv/app, /usr/local/bin) et base de 166 entrées.",
+        "5 altérations réelles : config.yml, appctl piégé, sudoers NOPASSWD, cron persistante et compte soc-backdoor uid 1001.",
+        "Détection immédiate code 5 (2 ajouts, 8 modifications), alerte automatique du timer systemd ~56 s plus tard, puis rebase et contrôle code 0."
+      ],
+      "en": [
+        "AIDE 0.17.4: dedicated config, 10 monitored paths (sudoers, accounts, sshd, cron, systemd, /srv/app, /usr/local/bin) and a 166-entry database.",
+        "5 real tampering actions: config.yml, trojanised appctl, NOPASSWD sudoers, persistent cron and soc-backdoor account uid 1001.",
+        "Immediate code 5 detection (2 added, 8 changed), systemd timer alert ~56 s later, then rebase and clean code 0 check."
+      ]
+    },
+    "result": {
+      "fr": "Code 5 avec 2 ajouts et 8 modifications, rapport horodaté + alerte syslog à 60 s, puis nettoyage, rebase et aide --check code 0.",
+      "en": "Exit code 5 with 2 added and 8 changed entries, timestamped report + syslog alert within 60 s, then cleanup, rebase and aide --check code 0."
+    },
+    "stack": [
+      "Linux",
+      "AIDE",
+      "FIM",
+      "systemd",
+      "Détection",
+      "Ubuntu 22.04"
+    ]
+  },
+  {
     "cat": "intrusion",
     "slug": "12-tests-intrusion/554-attaque-csrf-sur-application-de-test-et-correction",
     "date": "2026-11-22",
