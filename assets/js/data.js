@@ -82,7 +82,7 @@ const LABS = [
   {
     "cat": "linux",
     "slug": "01-linux/01-installation-de-debian-13-avec-partitionnement-lvm",
-    "date": "2026-11-15",
+    "date": "2026-03-08",
     "level": "beginner",
     "title": {
       "fr": "Installer Debian 13 minimal avec partitionnement LVM",
@@ -123,7 +123,7 @@ const LABS = [
   {
     "cat": "linux",
     "slug": "01-linux/02-depot-apt-local-avec-apt-ftparchive-et-nginx",
-    "date": "2026-11-15",
+    "date": "2026-03-14",
     "level": "beginner",
     "title": {
       "fr": "Dépôt APT local avec apt-ftparchive et Nginx",
@@ -164,7 +164,7 @@ const LABS = [
   {
     "cat": "linux",
     "slug": "01-linux/03-configuration-reseau-avec-netplan-ip-fixe-passerelle-et-dns",
-    "date": "2026-11-15",
+    "date": "2026-03-20",
     "level": "beginner",
     "title": {
       "fr": "Configuration réseau avec netplan : IP fixe, passerelle et DNS",
@@ -204,7 +204,7 @@ const LABS = [
   {
     "cat": "linux",
     "slug": "01-linux/04-planifier-des-taches-avec-cron-et-les-timers-systemd",
-    "date": "2026-11-15",
+    "date": "2026-04-17",
     "level": "beginner",
     "title": {
       "fr": "Planifier des tâches avec cron et les timers systemd",
@@ -244,7 +244,7 @@ const LABS = [
   {
     "cat": "linux",
     "slug": "01-linux/05-maitriser-journalctl-filtres-priorites-persistance-des-logs",
-    "date": "2026-11-15",
+    "date": "2026-04-23",
     "level": "beginner",
     "title": {
       "fr": "Maîtriser journalctl : filtres, priorités, persistance des logs",
@@ -283,7 +283,7 @@ const LABS = [
   {
     "cat": "linux",
     "slug": "01-linux/06-fuseau-horaire-et-synchronisation-ntp-avec-chrony",
-    "date": "2026-11-19",
+    "date": "2026-05-27",
     "level": "beginner",
     "title": {
       "fr": "Configurer le fuseau horaire et la synchronisation NTP avec chrony",
@@ -323,7 +323,7 @@ const LABS = [
   {
     "cat": "linux",
     "slug": "01-linux/07-personnaliser-le-shell-alias-prompt-bashrc-et-profils-par-ut",
-    "date": "2026-11-30",
+    "date": "2026-06-25",
     "level": "beginner",
     "title": {
       "fr": "Personnaliser le shell : alias, prompt, .bashrc et profils",
@@ -407,7 +407,7 @@ const LABS = [
   {
     "cat": "linux",
     "slug": "01-linux/38-mettre-en-place-selinux-ou-apparmor-sur-un-service-web-et-co",
-    "date": "2026-11-30",
+    "date": "2026-06-20",
     "level": "advanced",
     "title": {
       "fr": "Mettre en place SELinux ou AppArmor sur un service web et corriger les refus",
@@ -447,7 +447,7 @@ const LABS = [
   {
     "cat": "linux",
     "slug": "01-linux/48-creer-un-tableau-de-bord-d-etat-systeme-en-temps-reel-avec-u",
-    "date": "2026-11-30",
+    "date": "2026-07-01",
     "level": "advanced",
     "title": {
       "fr": "Tableau de bord d'état système en temps réel avec un script et un serveur web léger",
@@ -487,7 +487,7 @@ const LABS = [
   {
     "cat": "linux",
     "slug": "01-linux/50-configurer-rsyslog-pour-centraliser-les-logs-de-plusieurs-serveurs-linux",
-    "date": "2026-12-12",
+    "date": "2026-08-05",
     "level": "intermediate",
     "title": {
       "fr": "Configurer rsyslog pour centraliser les logs de plusieurs serveurs Linux",
@@ -527,7 +527,7 @@ const LABS = [
   {
     "cat": "windows",
     "slug": "02-windows/51-installer-windows-server-2022-et-configurer-les-roles-de-base",
-    "date": "2026-12-02",
+    "date": "2026-07-30",
     "level": "beginner",
     "title": {
       "fr": "Installer Windows Server 2022 et configurer les rôles de base",
@@ -568,7 +568,7 @@ const LABS = [
   {
     "cat": "windows",
     "slug": "02-windows/60-installer-active-directory-avec-un-controleur-de-domaine-principal",
-    "date": "2026-12-20",
+    "date": "2026-08-27",
     "level": "intermediate",
     "title": {
       "fr": "Installer Active Directory avec un contrôleur de domaine principal",
@@ -609,7 +609,7 @@ const LABS = [
   {
     "cat": "reseaux",
     "slug": "03-reseaux/03-configurer-le-routage-statique-entre-trois-routeurs",
-    "date": "2026-11-15",
+    "date": "2026-04-11",
     "level": "beginner",
     "title": {
       "fr": "Configurer le routage statique entre trois routeurs",
@@ -649,7 +649,7 @@ const LABS = [
   {
     "cat": "reseaux",
     "slug": "03-reseaux/101-concevoir-un-plan-dadressage-ipv4-avec-vlsm-pour-une-entrepr",
-    "date": "2026-12-20",
+    "date": "2026-09-02",
     "level": "beginner",
     "title": {
       "fr": "Concevoir un plan d'adressage IPv4 avec VLSM pour une entreprise de 4 sites",
@@ -689,7 +689,7 @@ const LABS = [
   {
     "cat": "parefeu",
     "slug": "04-pare-feu-vpn/151-installer-pfsense-en-vm-avec-interfaces-wan-lan-et-dmz",
-    "date": "2026-12-21",
+    "date": "2026-09-14",
     "level": "beginner",
     "title": {
       "fr": "Installer pfSense en VM avec interfaces WAN, LAN et DMZ",
@@ -729,7 +729,7 @@ const LABS = [
   {
     "cat": "parefeu",
     "slug": "04-pare-feu-vpn/163-deployer-un-vpn-wireguard-multi-sites-avec-routage",
-    "date": "2026-12-01",
+    "date": "2026-07-12",
     "level": "intermediate",
     "title": {
       "fr": "Déployer un VPN WireGuard multi-sites avec routage",
@@ -769,7 +769,7 @@ const LABS = [
   {
     "cat": "supervision",
     "slug": "05-supervision/201-installer-zabbix-server-et-superviser-un-premier-hote-linux",
-    "date": "2026-12-20",
+    "date": "2026-09-08",
     "level": "beginner",
     "title": {
       "fr": "Installer Zabbix server et superviser un premier hôte Linux",
@@ -810,7 +810,7 @@ const LABS = [
   {
     "cat": "supervision",
     "slug": "05-supervision/215-mettre-en-place-prometheus-et-node-exporter-sur-plusieurs-serveurs",
-    "date": "2026-12-12",
+    "date": "2026-08-10",
     "level": "intermediate",
     "title": {
       "fr": "Mettre en place Prometheus et node_exporter sur plusieurs serveurs",
@@ -850,7 +850,7 @@ const LABS = [
   {
     "cat": "sauvegarde",
     "slug": "07-sauvegarde/18-serveur-nas-openmediavault-avec-comptes-et-quotas",
-    "date": "2026-11-17",
+    "date": "2026-05-16",
     "level": "intermediate",
     "title": {
       "fr": "Mettre en place un serveur NAS (OpenMediaVault) pour les sauvegardes",
@@ -891,7 +891,7 @@ const LABS = [
   {
     "cat": "sauvegarde",
     "slug": "07-sauvegarde/314-mettre-en-place-restic-ou-borgbackup-avec-deduplication",
-    "date": "2026-12-01",
+    "date": "2026-07-07",
     "level": "intermediate",
     "title": {
       "fr": "Mettre en place Restic ou BorgBackup avec déduplication et chiffrement",
@@ -931,7 +931,7 @@ const LABS = [
   {
     "cat": "sauvegarde",
     "slug": "07-sauvegarde/338-cluster-web-haute-disponibilite-keepalived-haproxy",
-    "date": "2026-12-01",
+    "date": "2026-07-18",
     "level": "advanced",
     "title": {
       "fr": "Construire un cluster web haute disponibilité avec Keepalived et HAProxy",
@@ -971,7 +971,7 @@ const LABS = [
   {
     "cat": "services",
     "slug": "08-services-reseau/01-serveur-dns-local-avec-bind9-zones-directe-et-inverse",
-    "date": "2026-11-15",
+    "date": "2026-03-25",
     "level": "beginner",
     "title": {
       "fr": "Serveur DNS local avec Bind9 : zones directe et inverse",
@@ -1011,7 +1011,7 @@ const LABS = [
   {
     "cat": "services",
     "slug": "08-services-reseau/08-mettre-en-place-un-serveur-ntp-pour-tout-le-reseau",
-    "date": "2026-11-15",
+    "date": "2026-04-29",
     "level": "beginner",
     "title": {
       "fr": "Mettre en place un serveur NTP pour tout le réseau",
@@ -1050,7 +1050,7 @@ const LABS = [
   {
     "cat": "services",
     "slug": "08-services-reseau/354-installer-nginx-et-configurer-un-site-statique-avec-https",
-    "date": "2026-11-18",
+    "date": "2026-05-22",
     "level": "beginner",
     "title": {
       "fr": "Installer Nginx et configurer un site statique avec HTTPS",
@@ -1090,7 +1090,7 @@ const LABS = [
   {
     "cat": "services",
     "slug": "08-services-reseau/75-serveur-de-base-de-donnees-mariadb-avec-replication",
-    "date": "2026-11-15",
+    "date": "2026-05-10",
     "level": "intermediate",
     "title": {
       "fr": "Mettre en place un serveur MariaDB avec réplication",
@@ -1130,7 +1130,7 @@ const LABS = [
   {
     "cat": "identite",
     "slug": "10-identite-pki/04-creer-sa-propre-autorite-de-certification-avec-openssl",
-    "date": "2026-11-15",
+    "date": "2026-04-06",
     "level": "beginner",
     "title": {
       "fr": "Créer sa propre autorité de certification avec OpenSSL",
@@ -1170,7 +1170,7 @@ const LABS = [
   {
     "cat": "identite",
     "slug": "10-identite-pki/465-802-1x-filaire-avec-freeradius-et-ldap",
-    "date": "2026-11-27",
+    "date": "2026-06-08",
     "level": "intermediate",
     "title": {
       "fr": "Mettre en place du 802.1X filaire avec FreeRADIUS et LDAP",
@@ -1210,7 +1210,7 @@ const LABS = [
   {
     "cat": "identite",
     "slug": "10-identite-pki/471-mettre-en-place-un-pki-a-deux-niveaux-racine-hors-ligne-intermediaire-en-ligne",
-    "date": "2026-12-01",
+    "date": "2026-07-24",
     "level": "intermediate",
     "title": {
       "fr": "Mettre en place un PKI à deux niveaux (racine hors ligne, intermédiaire en ligne)",
@@ -1251,7 +1251,7 @@ const LABS = [
   {
     "cat": "defensive",
     "slug": "11-cybersecurite-defensive/514-mettre-en-place-suricata-avec-regles-personnalisees",
-    "date": "2026-12-17",
+    "date": "2026-08-16",
     "level": "intermediate",
     "title": {
       "fr": "Mettre en place Suricata avec règles personnalisées",
@@ -1291,7 +1291,7 @@ const LABS = [
   {
     "cat": "defensive",
     "slug": "11-cybersecurite-defensive/515-mettre-en-place-zeek-pour-analyser-le-trafic-reseau",
-    "date": "2026-12-18",
+    "date": "2026-08-22",
     "level": "intermediate",
     "title": {
       "fr": "Mettre en place Zeek pour analyser le trafic réseau",
@@ -1331,7 +1331,7 @@ const LABS = [
   {
     "cat": "defensive",
     "slug": "11-cybersecurite-defensive/538-construire-un-soc-complet-de-laboratoire-siem-soar-gestion-de-cas",
-    "date": "2026-12-31",
+    "date": "2026-11-27",
     "level": "advanced",
     "title": {
       "fr": "Construire un SOC complet de laboratoire (SIEM, SOAR, gestion de cas)",
@@ -1372,7 +1372,7 @@ const LABS = [
   {
     "cat": "defensive",
     "slug": "11-cybersecurite-defensive/518-detecter-elevation-de-privileges-linux-avec-auditd",
-    "date": "2027-01-01",
+    "date": "2026-12-09",
     "level": "intermediate",
     "title": {
       "fr": "Détecter une élévation de privilèges Linux avec auditd et des règles",
@@ -1413,7 +1413,7 @@ const LABS = [
   {
     "cat": "defensive",
     "slug": "11-cybersecurite-defensive/503-analyser-des-logs-dauthentification-ssh-pour-reperer-la-forc",
-    "date": "2027-01-01",
+    "date": "2026-12-15",
     "level": "beginner",
     "title": {
       "fr": "Analyser des logs d’authentification SSH pour repérer la force brute",
@@ -1455,7 +1455,7 @@ const LABS = [
   {
     "cat": "defensive",
     "slug": "11-cybersecurite-defensive/516-configurer-lintegrite-des-fichiers-avec-aide-ou-wazuh-fim",
-    "date": "2027-01-01",
+    "date": "2026-12-21",
     "level": "intermediate",
     "title": {
       "fr": "Configurer l’intégrité des fichiers avec AIDE ou Wazuh FIM",
@@ -1497,7 +1497,7 @@ const LABS = [
   {
     "cat": "defensive",
     "slug": "11-cybersecurite-defensive/512-ecrire-des-regles-de-detection-sigma-et-les-convertir-pour-u",
-    "date": "2027-01-01",
+    "date": "2026-12-26",
     "level": "intermediate",
     "title": {
       "fr": "Écrire des règles de détection Sigma et les convertir pour un SIEM",
@@ -1542,7 +1542,7 @@ const LABS = [
   {
     "cat": "intrusion",
     "slug": "12-tests-intrusion/554-attaque-csrf-sur-application-de-test-et-correction",
-    "date": "2026-11-22",
+    "date": "2026-06-02",
     "level": "beginner",
     "title": {
       "fr": "Réaliser une attaque CSRF sur une application de test et la corriger",
@@ -1582,7 +1582,7 @@ const LABS = [
   {
     "cat": "intrusion",
     "slug": "12-tests-intrusion/561-test-dintrusion-sur-juice-shop",
-    "date": "2026-11-30",
+    "date": "2026-06-14",
     "level": "intermediate",
     "title": {
       "fr": "Test d'intrusion complet sur Juice Shop",
@@ -1622,7 +1622,7 @@ const LABS = [
   {
     "cat": "intrusion",
     "slug": "12-tests-intrusion/562-elevation-de-privileges-vm-linux-vulnerable",
-    "date": "2026-12-31",
+    "date": "2026-12-03",
     "level": "intermediate",
     "title": {
       "fr": "Élévation de privilèges sur une VM Linux volontairement vulnérable",
@@ -1663,7 +1663,7 @@ const LABS = [
   {
     "cat": "conteneurs",
     "slug": "14-conteneurs-kubernetes/01-installer-docker-et-executer-ses-premiers-conteneurs",
-    "date": "2026-12-21",
+    "date": "2026-09-20",
     "level": "beginner",
     "title": {
       "fr": "Installer Docker et exécuter ses premiers conteneurs",
@@ -1704,7 +1704,7 @@ const LABS = [
   {
     "cat": "bdd",
     "slug": "16-bases-de-donnees/01-postgresql-premiere-base-avec-des-tables-liees",
-    "date": "2026-11-15",
+    "date": "2026-03-31",
     "level": "beginner",
     "title": {
       "fr": "PostgreSQL : première base avec des tables liées",
@@ -1744,7 +1744,7 @@ const LABS = [
   {
     "cat": "bdd",
     "slug": "16-bases-de-donnees/74-mettre-en-place-une-procedure-de-migration-de-schema-de-base",
-    "date": "2026-11-15",
+    "date": "2026-05-05",
     "level": "intermediate",
     "title": {
       "fr": "Migration de schéma de base de données sans interruption",
