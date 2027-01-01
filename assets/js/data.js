@@ -362,6 +362,50 @@ const LABS = [
   },
   {
     "cat": "linux",
+    "slug": "01-linux/08-installer-et-configurer-un-serveur-ssh-avec-banniere-et-logs",
+    "date": "2027-01-01",
+    "level": "beginner",
+    "title": {
+      "fr": "Configurer un serveur SSH avec bannière et logs détaillés",
+      "en": "Configure an SSH server with banner and detailed logs"
+    },
+    "tagline": {
+      "fr": "OpenSSH verrouillé par clé, root limité à la passerelle, bannière légale et journal dédié /var/log/ssh/sshd.log.",
+      "en": "Key-only OpenSSH, root restricted to the gateway, legal banner and dedicated /var/log/ssh/sshd.log."
+    },
+    "context": {
+      "fr": "Verrouiller un serveur SSH Debian 13 : accès par clé uniquement, root interdit sauf depuis la passerelle d'administration, bannière avant authentification et journalisation détaillée dans un fichier dédié.",
+      "en": "Harden a Debian 13 SSH server: key-only access, root forbidden except from the administration gateway, pre-auth banner and detailed logging to a dedicated file."
+    },
+    "bullets": {
+      "fr": [
+        "Drop-in sshd_config.d : LogLevel VERBOSE, PasswordAuthentication no, PermitRootLogin no, AllowUsers ops root, MaxAuthTries 3, LoginGraceTime 20, transferts désactivés.",
+        "Bannière /etc/issue.net et bloc Match Address 10.0.2.2 (root par clé uniquement depuis la passerelle) ; sshd -t et rsyslogd -N1 OK.",
+        "Six tests réels : ops par clé + bannière (code 0), clé refusée, compte inconnu, mot de passe désactivé, root refusé depuis 127.0.0.1, 4 mauvaises clés → MaxAuthTries 3.",
+        "rsyslog 8.2504 route sshd, sshd-session et sshd-auth vers /var/log/ssh/sshd.log (0640 root:adm, RFC 3339), persistance après redémarrage et clé de test supprimée."
+      ],
+      "en": [
+        "sshd_config.d drop-in: LogLevel VERBOSE, PasswordAuthentication no, PermitRootLogin no, AllowUsers ops root, MaxAuthTries 3, LoginGraceTime 20, forwarding disabled.",
+        "/etc/issue.net banner and Match Address 10.0.2.2 block (key-only root from the gateway); sshd -t and rsyslogd -N1 OK.",
+        "Six real tests: ops key + banner (code 0), unauthorised key, unknown user, password disabled, root refused from 127.0.0.1, 4 bad keys → MaxAuthTries 3.",
+        "rsyslog 8.2504 routes sshd, sshd-session and sshd-auth to /var/log/ssh/sshd.log (0640 root:adm, RFC 3339), survives reboot, test key removed."
+      ]
+    },
+    "result": {
+      "fr": "Un seul accès accepté sur six tests : ops par clé avec bannière ; les cinq refus tracés dans le journal dédié (empreinte de clé, Invalid user, ROOT LOGIN REFUSED, too many authentication failures) et réglages persistants après redémarrage.",
+      "en": "One accepted access out of six tests: ops by key with banner; all five refusals traced in the dedicated log (key fingerprint, Invalid user, ROOT LOGIN REFUSED, too many authentication failures) and settings persist after reboot."
+    },
+    "stack": [
+      "OpenSSH 10",
+      "rsyslog",
+      "Debian 13",
+      "sshd_config",
+      "ED25519",
+      "QEMU/KVM"
+    ]
+  },
+  {
+    "cat": "linux",
     "slug": "01-linux/38-mettre-en-place-selinux-ou-apparmor-sur-un-service-web-et-co",
     "date": "2026-11-30",
     "level": "advanced",
