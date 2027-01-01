@@ -1326,6 +1326,47 @@ const LABS = [
     ]
   },
   {
+    "cat": "defensive",
+    "slug": "11-cybersecurite-defensive/518-detecter-elevation-de-privileges-linux-avec-auditd",
+    "date": "2027-01-01",
+    "level": "intermediate",
+    "title": {
+      "fr": "Détecter une élévation de privilèges Linux avec auditd et des règles",
+      "en": "Detect Linux privilege escalation with auditd and rules"
+    },
+    "tagline": {
+      "fr": "19 règles auditd, 11 clés, 10 scénarios d'élévation détectés sur auid 1001.",
+      "en": "19 auditd rules, 11 keys, 10 escalation scenarios detected on auid 1001."
+    },
+    "context": {
+      "fr": "Détecter et attribuer une chaîne réelle d'élévation de privilèges et de persistance Linux depuis un compte non privilégié.",
+      "en": "Detect and attribute a real Linux privilege escalation and persistence chain from an unprivileged account."
+    },
+    "bullets": {
+      "fr": [
+        "Règles syscall et montres wa : SUID, setuid, capset, sudoers, comptes, cron, module noyau, audit, setcap.",
+        "Scénario réel stagiaire (auid 1001) : backdoor SUID, persistance root, tentative de module et altération audit.",
+        "Journal d'audit figé, ausearch/aureport et journal de détection : 10/10 scénarios détectés, puis nettoyage vérifié."
+      ],
+      "en": [
+        "Syscall rules and wa watches: SUID, setuid, capset, sudoers, accounts, cron, kernel module, audit, setcap.",
+        "Real stagiaire scenario (auid 1001): SUID backdoor, root persistence, module attempt and audit tampering.",
+        "Frozen audit log, ausearch/aureport and detection journal: 10/10 scenarios detected, then verified cleanup."
+      ]
+    },
+    "result": {
+      "fr": "126 événements clés dont 103 attribués à stagiaire, 10/10 scénarios détectés et contre-vérifiés après nettoyage.",
+      "en": "126 key events with 103 attributed to stagiaire, 10/10 scenarios detected and verified after cleanup."
+    },
+    "stack": [
+      "Linux",
+      "auditd",
+      "Détection",
+      "SOC",
+      "Ubuntu 22.04"
+    ]
+  },
+  {
     "cat": "intrusion",
     "slug": "12-tests-intrusion/554-attaque-csrf-sur-application-de-test-et-correction",
     "date": "2026-11-22",
