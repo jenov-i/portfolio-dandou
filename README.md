@@ -20,10 +20,10 @@ typographie **Sora** + **JetBrains Mono** auto-hébergées. Aucune image sur la 
   alias `#top`, `#skills`, `#journey`).
 - **Héros** : nom `DANDOU Jenovi`, ligne de rôle mono, 3 boutons, liens sociaux,
   **terminal à onglets** (`Session lab` / `whoami.txt`) et barre de 2 chiffres clés
-  (38 labs, 12 domaines) animés au premier affichage.
+  (39 labs, 12 domaines) animés au premier affichage.
 - **À propos** : parcours en deux paragraphes, tags, actions (CV, GitHub, dépôt du lab),
   4 cartes d'expertise et section **Stack technique** (5 cartes de compétences).
-- **Le lab** : catalogue filtrable (12 catégories) et cherchable des **38 labs**
+- **Le lab** : catalogue filtrable (12 catégories) et cherchable des **39 labs**
   publiés dans [`jenov-i/sysadmin-lab`](https://github.com/jenov-i/sysadmin-lab).
   Chaque lab ouvre une **fiche modale** (contexte, ce qui a été fait, résultat, stack)
   avec un lien vers le dépôt GitHub, suivi de la section **Méthode** (4 étapes, 2 compteurs vérifiables).
@@ -95,7 +95,7 @@ python3 -m http.server 8000
 
 ### Données (`assets/js/data.js`)
 
-- `LABS` : les 38 labs (`slug`, `cat`, `date`, `level`, `title`, `tagline`, `context`,
+- `LABS` : les 39 labs (`slug`, `cat`, `date`, `level`, `title`, `tagline`, `context`,
   `bullets`, `result`, `stack`). La fiche modale affiche ces champs et propose le lien
   `https://github.com/jenov-i/sysadmin-lab/tree/main/<slug>`.
 - `LAB_CATS` : les 12 catégories du catalogue.
