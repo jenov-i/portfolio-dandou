@@ -446,6 +446,51 @@ const LABS = [
   },
   {
     "cat": "linux",
+    "slug": "01-linux/42-mettre-en-place-un-cluster-de-deux-nuds-avec-pacemaker-et-co",
+    "date": "2027-01-02",
+    "level": "advanced",
+    "title": {
+      "fr": "Cluster haute disponibilité à deux nœuds avec Pacemaker et Corosync",
+      "en": "Two-node high-availability cluster with Pacemaker and Corosync"
+    },
+    "tagline": {
+      "fr": "VIP 192.168.99.100 et nginx basculés entre deux nœuds : standby en ~4 s, crash brutal en ~6 s, reprise contrôlée.",
+      "en": "VIP 192.168.99.100 and nginx failed over between two nodes: ~4 s standby switch, ~6 s crash failover, controlled recovery."
+    },
+    "context": {
+      "fr": "Rendre un service web hautement disponible derrière une adresse IP virtuelle avec deux serveurs Ubuntu qui se surveillent mutuellement.",
+      "en": "Make a web service highly available behind a virtual IP with two Ubuntu servers monitoring each other."
+    },
+    "bullets": {
+      "fr": [
+        "Corosync 3.1.6 en transport knet (AES-256/SHA-256, two_node: 1) et Pacemaker 2.1.2 piloté par pcs : anneaux dédiés aux adresses 192.168.99.13 et .14.",
+        "Groupe ordonné WebCluster : VIP ocf:heartbeat:IPaddr2 en 192.168.99.100/24 puis service nginx ocf:heartbeat:nginx, surveillances 10 s et 15 s.",
+        "Basculer réellement : standby de lab-linux-03 vers lab-linux-04 en ~4 s, arrêt brutal (crash) de .13 détecté et repris sur .14 en ~6 s, aucun retour automatique.",
+        "Retour nominal par standby temporaire de .14, configuration CIB conservée, mot de passe temporaire supprimé et VMs restaurées sur l'instantané de base."
+      ],
+      "en": [
+        "Corosync 3.1.6 over knet transport (AES-256/SHA-256, two_node: 1) and Pacemaker 2.1.2 driven by pcs: rings bound to explicit addresses 192.168.99.13 and .14.",
+        "Ordered WebCluster group: VIP ocf:heartbeat:IPaddr2 at 192.168.99.100/24 then nginx ocf:heartbeat:nginx, monitored every 10 s and 15 s.",
+        "Real failover tests: standby from lab-linux-03 to lab-linux-04 in ~4 s, hard crash of .13 detected and recovered on .14 in ~6 s, no automatic failback.",
+        "Controlled return to nominal via temporary standby of .14, CIB configuration preserved, temporary password removed and VMs reverted to the base snapshot."
+      ]
+    },
+    "result": {
+      "fr": "Le service web reste joignable sur la VIP pendant les basculements : standby ~4 s, crash brutal ~6 s, retour contrôlé sur lab-linux-03, deux nœuds Online et services enabled/active.",
+      "en": "The web service stays reachable through the VIP during failovers: ~4 s standby switch, ~6 s hard crash failover, controlled return to lab-linux-03, both nodes Online and services enabled/active."
+    },
+    "stack": [
+      "Pacemaker 2.1",
+      "Corosync 3.1",
+      "pcs",
+      "nginx",
+      "VIP",
+      "Ubuntu 22.04",
+      "VMware"
+    ]
+  },
+  {
+    "cat": "linux",
     "slug": "01-linux/48-creer-un-tableau-de-bord-d-etat-systeme-en-temps-reel-avec-u",
     "date": "2026-07-01",
     "level": "advanced",
